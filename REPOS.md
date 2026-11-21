@@ -12,7 +12,7 @@ The ~WuBu~ AGI: **WuBuOS** is the Body, **wubuwizard** the Brain,
 **WuBuNOS** the Compiler. The cohesion lives in the WuBuOS
 `docs/ECOSYSTEM.md`.
 
-## Own work (33 repos)
+## Own work (34 repos)
 
  1. **BearRL** — RL environment + proof engine, extracted from WuBuOS. Active.
  2. **VWS** — Forms designer — WuBu's Visual Basic. Active.
@@ -38,15 +38,16 @@ The ~WuBu~ AGI: **WuBuOS** is the Body, **wubuwizard** the Brain,
 22. **WuBuResearch** — Organ — the R&D Department. Active.
 23. **Wua** — Script substrate — slerm-Lua 5.4 in C11. Active.
 24. **distiller-c11** — Distiller One device path, from scratch. Active.
+26. **mindpalace** — Durable skill palace for agents: aggregated Hermes skills, 1000-step Devil's Advocate loop, prestige handoff, and the `mp` alias. Active.
 25. **quantum_rng_audit** — Secure RNG on a quantum-measurement simulation. Active.
-26. **slermes** — SLERM of Hermes Agent into a single C11 binary. Active.
-27. **wubucodec** — Video codec — 22/24 SOTA cats vs AV1. Active.
-28. **wubuedit** — SLERM ground-up C11 video editor. Active.
-29. **wubufw-tools** — Writes PE32+/FAT32 for the WuBuFW firmware, by hand. Active.
-30. **wubugrep** — From-scratch grep, strict C11. Active.
-31. **wuburvc** — Voice engine — C11 RVC, corr 0.9999. Active.
-32. **wubutv-network** — WuBuTV — the media network. Active.
-33. **wubuwizard** — Brain — amoeba AGI, C11 inference/training. Active.
+27. **slermes** — SLERM of Hermes Agent into a single C11 binary. Active.
+28. **wubucodec** — Video codec — 22/24 SOTA cats vs AV1. Active.
+29. **wubuedit** — SLERM ground-up C11 video editor. Active.
+30. **wubufw-tools** — Writes PE32+/FAT32 for the WuBuFW firmware, by hand. Active.
+31. **wubugrep** — From-scratch grep, strict C11. Active.
+32. **wuburvc** — Voice engine — C11 RVC, corr 0.9999. Active.
+33. **wubutv-network** — WuBuTV — the media network. Active.
+34. **wubuwizard** — Brain — amoeba AGI, C11 inference/training. Active.
 
 ## Third-party import batch (47 repos — 2026-07-28)
 
