@@ -12,7 +12,7 @@ The ~WuBu~ AGI: **WuBuOS** is the Body, **wubuwizard** the Brain,
 **WuBuNOS** the Compiler. The cohesion lives in the WuBuOS
 `docs/ECOSYSTEM.md`.
 
-## Own work (35 repos)
+## Own work (36 repos)
 
  1. **BearRL** — RL environment + proof engine, extracted from WuBuOS. Active.
  2. **VWS** — Forms designer — WuBu's Visual Basic. Active.
@@ -50,6 +50,8 @@ The ~WuBu~ AGI: **WuBuOS** is the Body, **wubuwizard** the Brain,
 34. **wubuwizard** — Brain — amoeba AGI, C11 inference/training. Active.
 
 35. **WuBuWeb** — The web layer: URL, HTTP/1.1 message bytes, HTML to text, C11. Imported by WuBuOS at `src/web`. Active.
+36. **WuBuTiling** — GEMM tile-grid traversal as a tuning axis (quadtree Z-order vs row-major), swept over 200 configurations per size and measured against an untiled reference. Records its own negative result: Z-order lost at 1024³. Active.
+
 ## Third-party import batch (47 repos — 2026-07-28)
 
 All pushed on one day in a reference import. **Not ~WuBu~ own work** — these are forks and experiments by other people, kept for study or archived. The photoshop-family rule means they must never be presented as own-repos. **Recommended: archive each on GitHub (one click, reversible).**
