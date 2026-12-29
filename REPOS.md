@@ -12,7 +12,7 @@ The ~WuBu~ AGI: **WuBuOS** is the Body, **wubuwizard** the Brain,
 **WuBuNOS** the Compiler. The cohesion lives in the WuBuOS
 `docs/ECOSYSTEM.md`.
 
-## Own work (36 repos)
+## Own work (37 repos)
 
  1. **BearRL** — RL environment + proof engine, extracted from WuBuOS. Active.
  2. **VWS** — Forms designer — WuBu's Visual Basic. Active.
@@ -51,6 +51,8 @@ The ~WuBu~ AGI: **WuBuOS** is the Body, **wubuwizard** the Brain,
 
 35. **WuBuWeb** — The web layer: URL, HTTP/1.1 message bytes, HTML to text, C11. Imported by WuBuOS at `src/web`. Active.
 36. **WuBuTiling** — GEMM tile-grid traversal as a tuning axis (quadtree Z-order vs row-major), swept over 200 configurations per size and measured against an untiled reference. Records its own negative result: Z-order lost at 1024³. Active.
+
+37. **WuBuMemory** — Clean-room C11 memory engine slermed from Supermemory behaviour and public API: facts, profiles, hybrid recall, memory graph. Active.
 
 ## Third-party import batch (47 repos — 2026-07-28)
 
