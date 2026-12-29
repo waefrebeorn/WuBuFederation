@@ -33,3 +33,7 @@ statement is always:
 
 > ~WuBu~ work is made by hand and by slermes, the user's own agent. Nothing
 > else has written a line.
+
+WuBuMemory is own work under this rule: a clean-room SLERM of Supermemory's
+published behaviour and public API. No Supermemory source was copied, linked, or
+derived; the inspiration and reference surface are named in its README.
